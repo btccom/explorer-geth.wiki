@@ -12,4 +12,7 @@
 
 [add openethertum tracer.](https://github.com/btccom/explorer-geth/commit/317f5873387196a1e56c0717ebffc151a0c368b1)
 
+        both modified:   eth/tracers/internal/tracers/assets.go
+        both modified:   eth/tracers/tracer.go
+        both modified:   eth/api_trace.go
 
